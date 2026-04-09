@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Lista de Exercícios</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="menu">
+    <button onclick="mostrar(1)">Atividade 1</button>
+    <button onclick="mostrar(2)">Atividade 2</button>
+    <button onclick="mostrar(3)">Atividade 3</button>
+    <button onclick="mostrar(4)">Atividade 4</button>
+    <button onclick="mostrar(5)">Atividade 5</button>
+    <button onclick="mostrar(6)">Atividade 6</button>
+    <button onclick="mostrar(7)">Atividade 7</button>
+    <button onclick="mostrar(8)">Atividade 8</button>
+</div>
+
+<div id="sec1" class="secao ativa">
+    <h1>Perfil de Personagem</h1>
+
+    <div class="perfil">
+        <h2>Homem-Aranha</h2>
+
+        <img src="imagens/homen-aranha.webp" alt="Homem-Aranha">
+
+        <h3>Habilidades</h3>
+        <ul>
+            <li>Sentido Aranha</li>
+            <li>Super força</li>
+            <li>Escalar paredes</li>
+        </ul>
+
+        <p>
+            Peter Parker é um jovem que ganhou poderes após ser picado por uma aranha radioativa.
+            Ele usa suas habilidades para proteger Nova York.
+        </p>
+    </div>
+</div>
+
+<div id="sec2" class="secao">
+    <h1>Card de Herói</h1>
+
+    <div class="card-heroi">
+        <h2>Batman</h2>
+        <p class="tipo">Herói</p>
+
+        <img src="imagens/batman.jpg" alt="Batman">
+
+        <div class="status">
+            <p>Vida: 85/100</p>
+<div class="barra">
+    <div class="vida"></div>
+</div>
+
+<p>Poder: 70/100</p>
+<div class="barra">
+    <div class="poder"></div>
+</div>
+
+<p>Inteligência: 90/100</p>
+<div class="barra">
+    <div class="inteligencia"></div>
+</div>
+        </div>
+    </div>
+</div>
+
+<div id="sec3" class="secao">
+    <h1>Episódios Favoritos de Smallville</h1>
+
+    <ul class="lista-episodios">
+    <li class="favorito">Pilot (T1E1) ⭐</li>
+    <li>Rosetta (T2E17)</li>
+    <li>Justice (T6E11)</li>
+    <li>Crusade (T4E1)</li>
+    <li>Arrival (T5E1)</li>
+</ul>
+</div>
+
+<div id="sec4" class="secao">
+    <h1>Modo Jedi</h1>
+
+    <button class="btn-jedi" onclick="ativarJedi()">
+        Ativar Modo Jedi
+    </button>
+
+    <p id="textoJedi">Clique no botão para ativar...</p>
+</div>
+
+<div id="sec5" class="secao">
+    <h1>Sistema de Pontuação</h1>
+
+    <div class="pontos-box">
+        <p>XP Atual:</p>
+        <h2 id="xp">0</h2>
+
+        <button onclick="ganharXP()">+10 XP</button>
+        <button onclick="perderXP()">-5 XP</button>
+    </div>
+</div>
+
+<div id="sec6" class="secao">
+    <h1>Quiz Geek</h1>
+
+    <div class="pergunta">
+        <p>1. Quem é o pai do Luke Skywalker?</p>
+        <button onclick="responder(this, true)">Darth Vader</button>
+<button onclick="responder(this, false)">Yoda</button>
+    </div>
+
+    <div class="pergunta">
+        <p>2. Qual é o nome do martelo do Thor?</p>
+        <button onclick="responder(this, true)">Mjolnir</button>
+<button onclick="responder(this, false)">Stormbreaker</button>
+    </div>
+
+    <div class="pergunta">
+        <p>3. Quem é o rival do Naruto?</p>
+        <button onclick="responder(this, true)">Sasuke</button>
+<button onclick="responder(this, false)">Kakashi</button>
+    </div>
+
+    <h2 id="resultadoQuiz">Pontuação: 0</h2>
+</div>  
+
+<div id="sec7" class="secao">
+    <h1>Troca de Tema</h1>
+
+    <button class="btn-tema" onclick="trocarTema()">
+        Alternar Tema
+    </button>
+
+    <p>Teste o tema claro e escuro!</p>
+</div>
+
+<div id="sec8" class="secao">
+    <h1>Galeria de Personagens</h1>
+
+    <div class="galeria">
+        <img src="imagens/deadpool.jpg" onclick="mostrarDetalhe('Deadpool: Anti-herói sarcástico e quase imortal.')">
+        
+        <img src="imagens/naruto.jpg" onclick="mostrarDetalhe('Naruto Uzumaki: Ninja determinado que quer ser Hokage.')">
+        
+        <img src="imagens/goku.jpg" onclick="mostrarDetalhe('Goku: guerreiro saiyajin extremamente poderoso')">
+    </div>
+
+    <div class="detalhe">
+        <p id="info">Clique em um personagem para ver detalhes</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

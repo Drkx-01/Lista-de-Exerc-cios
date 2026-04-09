@@ -1,0 +1,282 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.menu {
+    background: #222;
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.menu button {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    background: #444;
+    color: white;
+    border-radius: 5px;
+}
+
+.menu button:hover {
+    background: #666;
+}
+    
+.secao {
+    display: none;
+    padding: 20px;
+}
+
+.ativa {
+    display: block;
+}
+
+/*-Atividade 1-*/
+
+.perfil {
+    background: #111;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+.perfil img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.perfil h2 {
+    color: red;
+}
+
+.perfil ul {
+    list-style: none;
+    padding: 0;
+}
+
+.perfil li {
+    background: #222;
+    margin: 5px 0;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/*-Atividade 2-*/
+.card-heroi {
+    background: #1a1a1a;
+    color: white;
+    width: 250px;
+    margin: auto;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.card-heroi img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.tipo {
+    background: gold;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.status {
+    margin-top: 10px;
+}
+
+.barra {
+    background: #333;
+    height: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.vida {
+    width: 80%;
+    height: 100%;
+    background: red;
+    border-radius: 5px;
+}
+
+.poder {
+    width: 70%;
+    height: 100%;
+    background: blue;
+    border-radius: 5px;
+}
+
+.inteligencia {
+    width: 90%;
+    height: 100%;
+    background: purple;
+    border-radius: 5px;
+}
+
+/*-Atividade 3-*/
+.lista-episodios {
+    max-width: 400px;
+    margin: auto;
+    padding: 0;
+    list-style: none;
+}
+
+.lista-episodios li {
+    background: #222;
+    color: white;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.lista-episodios li:hover {
+    background: #444;
+    transform: scale(1.03);
+}
+
+.favorito {
+    background: gold;
+    color: black;
+    font-weight: bold;
+}
+
+/*-Atividade 4-*/
+.btn-jedi {
+    background: #222;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-jedi:hover {
+    background: #00ffcc;
+    color: black;
+}
+
+/*-Atividade 5-*/
+.pontos-box {
+    text-align: center;
+    background: #111;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    margin: auto;
+}
+
+.pontos-box h2 {
+    font-size: 40px;
+    margin: 10px 0;
+    color: #00ffcc;
+}
+
+.pontos-box button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.3s;
+}
+
+.pontos-box button:hover {
+    background: #00ffcc;
+    color: black;
+}
+
+/*-Atividade 6-*/
+.pergunta {
+    background: #111;
+    color: white;
+    padding: 15px;
+    margin: 10px auto;
+    border-radius: 10px;
+    max-width: 400px;
+    text-align: center;
+}
+
+.pergunta button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.3s;
+}
+
+.pergunta button:hover {
+    background: #00ffcc;
+    color: black;
+}
+
+.pergunta button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+/*-Atividade 7-*/
+.btn-tema {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-tema:hover {
+    background: #00ffcc;
+    color: black;
+}
+
+.dark {
+    background: #121212;
+    color: white;
+}
+
+/*-Atividade 8-*/
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.1);
+}
+
+.detalhe {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+}
